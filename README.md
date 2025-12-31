@@ -1,3 +1,7 @@
+Trươc khi chạy: cd packages/hardhat
+yarn add @openzeppelin/contracts@4.9.3
+
+
 # 🏗 Scaffold-ETH 2
 
 <h4 align="center">
